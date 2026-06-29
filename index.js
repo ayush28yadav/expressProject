@@ -48,13 +48,4 @@ app.listen(PORT, () => {
   console.log(`App is running on port ${PORT}`);
 });
 
-// 1. Start with app.get("/", (req, res) => { res.send("Hello") })
-// 2. Introduce req and res
-// 3. Add express.json() for req.body
-// 4. Show req.query with /demo?name=Alice
-// 5. Show req.params with /hello/Alice
-// 6. Move logic into routes
-// 7. Move logic into controllers
-// 8. Add middlewares like logger
-// 9. Show middleware chaining with multiple middleware functions
-// 10. Cover GET, POST, PUT, PATCH, DELETE using an in-memory array
+
